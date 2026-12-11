@@ -30,7 +30,7 @@ crossterm = { version = "0.29", features = ["event-stream"] }
 # CRITICAL NOTE FOR WINDOWS COMPATIBILITY:
 # default-features MUST be false to exclude `chafa-dyn` (requires C libchafa via pkg-config).
 # Features ["crossterm", "image-defaults"] provide pure-Rust Kitty, Sixel, iTerm2, and Halfblocks.
-ratatui-image = { version = "11.1.0", default-features = false, features = ["crossterm", "image-defaults"] }
+ratatui-image = { version = "12.0.0", default-features = false, features = ["crossterm", "image-defaults"] }
 image = { version = "0.25", default-features = false, features = ["jpeg", "png", "tiff", "webp"] }
 
 # Serialization & Protocols
@@ -61,7 +61,7 @@ tempfile = "3.17"
 kamadak-exif = "0.6"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.59", features = [
+windows-sys = { version = "0.61", features = [
     "Win32_Foundation",
     "Win32_Storage_FileSystem",
 ] }
